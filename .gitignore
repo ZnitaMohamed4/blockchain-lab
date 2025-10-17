@@ -1,0 +1,7 @@
+# Compiled binaries
+merkle
+pow
+pos
+blockchain
+*.o
+*.out
